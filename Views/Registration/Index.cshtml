@@ -1,0 +1,44 @@
+﻿@model RegistrationPage.Models.RegistrationModel
+@{
+    ViewData["Title"] = "Registration Page";
+}
+
+<div class="form-container">
+    <h2>Registration Page</h2>
+    <form method="post" id="registrationForm">
+        <label>Email:</label>
+        <input type="email" asp-for="Email" placeholder="Enter Email" required /><br />
+
+        <label>First Name:</label>
+        <input type="text" asp-for="FirstName" placeholder="Enter First Name" required /><br />
+
+        <label>Last Name:</label>
+        <input type="text" asp-for="LastName" placeholder="Enter Last Name" required /><br />
+
+        <label>Password:</label>
+        <input type="password" asp-for="Password" placeholder="Enter Password" required /><br />
+
+        <label>City:</label>
+        <input type="text" asp-for="City" placeholder="Enter City" required /><br />
+
+        <label>Gender:</label>
+        <select asp-for="Gender">
+            <option value="">-- Select Gender --</option>
+            <option>Male</option>
+            <option>Female</option>
+        </select><br />
+
+        <label>Study Level:</label>
+        <select asp-for="StudyLevel">
+            <option value="">-- Select Level --</option>
+            <option>BA</option>
+            <option>Master</option>
+            <option>PhD</option>
+        </select><br />
+
+        <button type="submit" id="saveBtn">Save</button>
+    </form>
+</div>
+
+<script src="~/js/site.js"></script>
+<link rel="stylesheet" href="~/css/site.css" />
